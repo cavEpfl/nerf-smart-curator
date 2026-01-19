@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# IDE / System
+.vscode/
+.idea/
+.DS_Store
+
+# Lightly Studio Database
+lightly_studio.db
+lightly_studio.db.wal
+lightly_studio.db.shm
+wandb/
+
+# Project Data & Output (Do not commit large datasets)
+data/
+outputs/
+output_*/
+colmap_workspace/
+final_*/
+colmap/
+colmap_*/
+*_output_*/
+dataset_*/
+colmap_ready/
+
+# Media
+*.mov
+*.mp4
+
+# Generated Artifacts
+*.npy
+*.csv
+# Keep important docs but ignore generated metadata found in root if any
+*.json
+!walkthrough.md
+!README.md
+thought_process.md
